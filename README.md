@@ -65,10 +65,11 @@ The project is divided into the following stages:
 ## 📂 Project Structure (Example)
 ```text
 .
+├── conf/
 ├── data/
-├── etl/
-├── ml/
-├── pipelines/
+├── jobs/
+├── requirements/
+|    └── requirements.txt
 ├── notebooks/
 ├── README.md
 └── requirements.txt
